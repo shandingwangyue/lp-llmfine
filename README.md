@@ -1,6 +1,6 @@
-# LLM Finetune Optim 🚀
+# LP LLM Finetune Optim 🚀
 
-高性能大语言模型微调优化框架，基于Unsloth技术，支持最新模型并在入门级显卡上提供优化的训练性能。
+高性能大语言模型微调优化框架，参考Unsloth技术，重新设计，支持最新模型并在入门级显卡上提供优化的训练性能。
 
 ## ✨ 特性
 
@@ -20,7 +20,7 @@
 ```bash
 # 克隆项目
 git clone <repository-url>
-cd llm-finetune-optim
+cd lp-llmfine
 
 # 安装依赖
 pip install -e .[dev]
